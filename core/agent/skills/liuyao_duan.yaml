@@ -1,0 +1,44 @@
+# 六爻断卦 Skill：DAG 声明（阶段5 · 内置技能1）
+# 执行器见 core/agent/orchestrator.py；推理链 prompt 见 liuyao_duan_chain.md
+name: liuyao_duan
+description: 六爻断卦（分步推演 · 引用原文）——摇卦/排盘 → 检索典籍 → 九步推理链断卦 → 归档
+params:
+  question:
+    type: string
+    required: true
+    desc: 所问何事（如：近期求财趋势）
+  coins:
+    type: array
+    required: false
+    desc: 手动六掷（单/拆/重/交，初爻→上爻）；不给则在线摇卦
+  date:
+    type: string
+    required: false
+    desc: 手动模式的起卦公历日期 YYYY-MM-DD（与 day_ganzhi 二选一）
+nodes:
+  now:
+    tool: get_current_time
+    depends: []
+  chart:
+    tool: cast_liuyao
+    # coins 给了用手动（date 或 day_ganzhi 供时间），否则 auto 在线摇
+    args: { auto: "${auto_mode}" }
+    args_from:
+      coins: "${params.coins}"
+      date: "${params.date}"
+      day_ganzhi: "${params.day_ganzhi}"
+    depends: [now]
+  evidence:
+    tool: search_corpus
+    args: { query: "${params.question}", k: 6 }
+    depends: []
+  interpret:
+    llm: true
+    prompt_file: liuyao_duan_chain.md
+    depends: [chart, evidence]
+  verify:
+    tool: __verify_citations
+    depends: [interpret, evidence]
+  archive:
+    tool: __archive_divination
+    depends: [verify]

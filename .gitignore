@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# 环境与密钥
+.env
+
+# macOS
+.DS_Store
+
+# 数据：原始语料与向量库持久化不入库（原始古籍文本在 docs/corpus/，绝不提交）
+data/
+docs/corpus/
+
+# 前端（阶段6）
+node_modules/
+frontend/dist/
+app/static/assets/
+
+# SQLite 本地库
+*.db
+*.sqlite3

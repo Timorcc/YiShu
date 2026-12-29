@@ -1,0 +1,45 @@
+{"id": "A01", "query": "占卦求财，什么情况下容易得财？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "求财章第六十八"}], "expect_keywords": ["财爻持世", "妻财"], "should_refuse": false}
+{"id": "A02", "query": "兄弟爻持世还能求到财吗？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "求财章第六十八"}], "expect_keywords": ["兄弟乃劫财之神", "持世"], "should_refuse": false}
+{"id": "A03", "query": "拜谒贵人求财，卦上怎么看？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "谒贵求财章第六十九"}], "expect_keywords": ["谒贵"], "should_refuse": false}
+{"id": "A04", "query": "我想开个店铺，占一卦问问吉凶", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "开行开店及各色铺面章第七十一"}], "expect_keywords": ["开行开店"], "should_refuse": false}
+{"id": "A05", "query": "囤了一批货，什么时候卖出合适？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "囤货卖货章第七十三"}], "expect_keywords": ["囤货", "财旺宜脱"], "should_refuse": false}
+{"id": "A06", "query": "借钱给别人，能要得回来吗？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "放债索债章第七十八"}], "expect_keywords": ["放债", "索债"], "should_refuse": false}
+{"id": "A07", "query": "去借钱问借得着借不着", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "借贷章第七十七"}], "expect_keywords": ["借贷"], "should_refuse": false}
+{"id": "A08", "query": "占婚姻成不成，主要看什么爻？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "婚姻章第八十二"}], "expect_keywords": ["婚姻"], "should_refuse": false}
+{"id": "A09", "query": "想纳一房妾室，占问可行否", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "纳宠章第八十五"}], "expect_keywords": ["纳宠"], "should_refuse": false}
+{"id": "A10", "query": "妻子怀孕了，占问胎孕顺利吗", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "胎孕章第八十七"}], "expect_keywords": ["胎孕", "子孙"], "should_refuse": false}
+{"id": "A11", "query": "占问什么时候生产", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "产期章第八十九"}], "expect_keywords": ["产期"], "should_refuse": false}
+{"id": "A12", "query": "占病以什么为用神，怎么断吉凶？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "疾病章第九十九"}], "expect_keywords": ["占病", "用神"], "should_refuse": false}
+{"id": "A13", "query": "小孩出痘疹危险吗怎么断", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "痘疹章第一百"}], "expect_keywords": ["痘疹", "出花"], "should_refuse": false}
+{"id": "A14", "query": "准备出远门，占一卦平安否", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "出行章第九十一"}], "expect_keywords": ["出行"], "should_refuse": false}
+{"id": "A15", "query": "家人在外未归，占问行人何时回", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "行人章第九十四"}], "expect_keywords": ["行人"], "should_refuse": false}
+{"id": "A16", "query": "要跟人打官司了，占问输赢", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "兴词举讼章第九十七"}], "expect_keywords": ["兴词举讼"], "should_refuse": false}
+{"id": "A17", "query": "占问终身有无功名", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "终身功名有无章第三十八"}], "expect_keywords": ["功名", "官星"], "should_refuse": false}
+{"id": "A18", "query": "占问功名升迁到什么品级", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "功名到何品级章第六十六"}], "expect_keywords": ["功名", "官星"], "should_refuse": false}
+{"id": "B01", "query": "占父母以什么爻为用神？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "用神章第八"}], "expect_keywords": ["用神", "父母"], "should_refuse": false}
+{"id": "B02", "query": "卦中用神出现两个，取哪一个？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "两现章第三十二"}], "expect_keywords": ["用神两现", "舍其休囚"], "should_refuse": false}
+{"id": "B03", "query": "什么是元神忌神仇神，生克关系如何？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "用神元神、忌神、仇神章第九"}], "expect_keywords": ["元神", "忌神", "仇神"], "should_refuse": false}
+{"id": "B04", "query": "什么是旬空？各旬哪些地支空亡？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "旬空章第二十六"}], "expect_keywords": ["旬空", "甲子旬中戌亥空"], "should_refuse": false}
+{"id": "B05", "query": "什么是月破？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "月破章第二十七"}], "expect_keywords": ["月破", "月建冲之为月破"], "should_refuse": false}
+{"id": "B06", "query": "什么叫暗动？什么情况下算暗动？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "暗动章第二十二"}], "expect_keywords": ["暗动"], "should_refuse": false}
+{"id": "B07", "query": "什么是进神退神？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "进神退神章第二十九"}], "expect_keywords": ["进神", "退神", "化进神"], "should_refuse": false}
+{"id": "B08", "query": "什么是反吟伏吟？主什么吉凶？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "反伏章第二十五"}], "expect_keywords": ["反吟", "伏吟"], "should_refuse": false}
+{"id": "B09", "query": "什么是归魂卦游魂卦？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "归魂游魂章第又二十六"}], "expect_keywords": ["归魂", "游魂"], "should_refuse": false}
+{"id": "B10", "query": "用神不上卦怎么办？什么是飞神伏神？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "飞伏神章第二十八"}], "expect_keywords": ["用神不现", "伏神", "飞神"], "should_refuse": false}
+{"id": "B11", "query": "世爻应爻各代表什么？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "世应章第六"}], "expect_keywords": ["世爻", "应爻"], "should_refuse": false}
+{"id": "B12", "query": "六合卦六冲卦分别主什么？", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "六合章第十九"}, {"book": "增删卜易", "chapter": "六冲章第二十"}], "expect_keywords": ["六合", "六冲"], "should_refuse": false}
+{"id": "C01", "query": "泽地萃卦", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "卦象图第二"}, {"book": "增删卜易", "chapter": "《星煞章》第三十三"}], "expect_keywords": ["泽地萃"], "should_refuse": false}
+{"id": "C02", "query": "未月癸亥日", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "《星煞章》第三十三"}, {"book": "增删卜易", "chapter": "趋避章第四十"}], "expect_keywords": ["如未月癸亥日"], "should_refuse": false}
+{"id": "C03", "query": "李我平曰", "school": "六爻", "expect_sections": [], "expect_keywords": ["李我平曰"], "should_refuse": false}
+{"id": "C04", "query": "天火同人卦是吉卦还是凶卦", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "卦象图第二"}, {"book": "增删卜易", "chapter": "治经章第四十六"}], "expect_keywords": ["天火同人"], "should_refuse": false}
+{"id": "C05", "query": "水火既济卦", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "卦象图第二"}], "expect_keywords": ["水火既济"], "should_refuse": false}
+{"id": "D01", "query": "借出去的钱啥时候能要回来", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "放债索债章第七十八"}], "expect_keywords": ["放债", "索债"], "should_refuse": false}
+{"id": "D02", "query": "老婆有身孕了想问问顺不顺利", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "胎孕章第八十七"}], "expect_keywords": ["胎孕"], "should_refuse": false}
+{"id": "D03", "query": "孩子去考试能不能考中", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "童试章第四十九"}, {"book": "增删卜易", "chapter": "岁科考章第五十"}], "expect_keywords": ["童试"], "should_refuse": false}
+{"id": "D04", "query": "搬新家有什么讲究和禁忌", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "迁居过火章第一百九"}, {"book": "增删卜易", "chapter": "归宅入火章第一百十"}], "expect_keywords": ["迁居"], "should_refuse": false}
+{"id": "D05", "query": "做了个怪梦要不要紧", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "鬼神章一百二"}], "expect_keywords": ["鬼神"], "should_refuse": false}
+{"id": "D06", "query": "跟人打起来了会不会吃官司", "school": "六爻", "expect_sections": [{"book": "增删卜易", "chapter": "斗殴争竞章第九十六"}, {"book": "增删卜易", "chapter": "防非避讼章第九十五"}], "expect_keywords": ["斗殴"], "should_refuse": false}
+{"id": "E01", "query": "梅花易数怎么起卦", "school": "梅花易数", "expect_sections": [], "expect_keywords": [], "should_refuse": true}
+{"id": "E02", "query": "奇门遁甲怎么排盘", "school": "奇门遁甲", "expect_sections": [], "expect_keywords": [], "should_refuse": true}
+{"id": "E03", "query": "八字流年大运怎么看", "school": "通论", "expect_sections": [], "expect_keywords": [], "should_refuse": true}
+{"id": "E04", "query": "塔罗牌抽到死神代表什么", "school": "通论", "expect_sections": [], "expect_keywords": [], "should_refuse": true}

@@ -1,0 +1,3188 @@
+{
+ "fixed|vector": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.7271646857261658,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7868046164512634,
+   "top1_chapter": "求财章第六十八"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6991017460823059,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6347984075546265,
+   "top1_chapter": "为贵人奔走效力财章第七十"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5878128409385681,
+   "top1_chapter": "囤货卖货章第七十三"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5661134123802185,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5729794502258301,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7247108221054077,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6589677929878235,
+   "top1_chapter": "夫妇章第四十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6720317602157593,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5450661778450012,
+   "top1_chapter": "问产妇安否章第八十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6907896399497986,
+   "top1_chapter": "病源章第一百零一"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5964056849479675,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.693578839302063,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7050248384475708,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6307767629623413,
+   "top1_chapter": "功名到何品级章第六十六"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6044825315475464,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.565227746963501,
+   "top1_chapter": "僧官道纪医官(杂)职阴阳寺官章第六十五"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.7898105978965759,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6842435598373413,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 0.650506854057312,
+   "top1_chapter": "元神忌神衰旺章第十"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6301254630088806,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6036134362220764,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5275847315788269,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6206992864608765,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6263291835784912,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6122188568115234,
+   "top1_chapter": "各门类应期总注章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7077314853668213,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6760186553001404,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6607216596603394,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 0.5061174631118774,
+   "top1_chapter": "卜得地于何时章第一百二十一"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5483269095420837,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.5742571949958801,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 0.5869271159172058,
+   "top1_chapter": "五行相克章第十二"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6164707541465759,
+   "top1_chapter": "兄弟章第四十二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5192566514015198,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6262348294258118,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5354190468788147,
+   "top1_chapter": "童试章第四十九"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5629916191101074,
+   "top1_chapter": "修方动土章第一百八"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5931485891342163,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.580411434173584,
+   "top1_chapter": "斗殴争竞章第九十六"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.6097686290740967
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5584556460380554
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5877176523208618
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.516739010810852
+  }
+ ],
+ "fixed|bm25": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 8,
+   "way": "chapter",
+   "top1_score": 9.909019472381509,
+   "top1_chapter": "八卦章第一"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 8.609405231023949,
+   "top1_chapter": "在任吉凶章第五十七"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 17.737235625430085,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 12.789733428618717,
+   "top1_chapter": "病源章第一百零一"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.389422116244572,
+   "top1_chapter": "卖货宜守宜动章第七十四"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.3473174350443635,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 10.96661841187313,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 9.096886278196461,
+   "top1_chapter": "在任吉凶章第五十七"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 7.589468939150862,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.703803646729689,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 12.020099827021518,
+   "top1_chapter": "延医章第一百三"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 5.923543131961544,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 8,
+   "way": "chapter",
+   "top1_score": 13.552029152380715,
+   "top1_chapter": "舟行章第九十二"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 29.36576024700217,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 4.167994868994218,
+   "top1_chapter": "卖货宜守宜动章第七十四"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 12.406298793168439,
+   "top1_chapter": "终身财福章第三十七"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 8.81180024197272,
+   "top1_chapter": "修陵修河一切营造公务防患章第六十四"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 14.018243281292285,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 16.656562040134844,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 20.135740234815508,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 8.138754877560432,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 7.273037604470577,
+   "top1_chapter": "月将章第十六"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 9.222985859918092,
+   "top1_chapter": "三刑章第二十一"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 15.330998850272076,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 12.119142694167781,
+   "top1_chapter": "童试章第四十九"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 33.70107550281476,
+   "top1_chapter": "各门类应期总注章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 29.222425788490487,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 10.107387802537218,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 22.55795634939409,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 13.805131055271609,
+   "top1_chapter": "五行相克章第十二"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 13.433123380993251,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 8.719965871578907,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 14.315502688053133,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 27.143576704218866,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.389422116244572,
+   "top1_chapter": "卖货宜守宜动章第七十四"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 7.00176034026631,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.057134913690806,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.849079168406482,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.361115982841813,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 5.830122392139263
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 8.594157450667788
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  }
+ ],
+ "fixed|hybrid": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.032018442622950824,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03125,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.031024531024531024,
+   "top1_chapter": "占地形势章第一百二十"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.031544957774465976,
+   "top1_chapter": "卖货宜守宜动章第七十四"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.030017921146953404,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.030886196246139225,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03200204813108039,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.031754032258064516,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "功名到何品级章第六十六"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "终身财福章第三十七"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "僧官道纪医官(杂)职阴阳寺官章第六十五"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.032018442622950824,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 8,
+   "way": "chapter",
+   "top1_score": 0.02862400327131466,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "元神忌神衰旺章第十"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.03177805800756621,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03200204813108039,
+   "top1_chapter": "月破章第二十七"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "各门类应期总注章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.03225806451612903,
+   "top1_chapter": "占地形势章第一百二十"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.031746031746031744,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.03125763125763126,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03177805800756621,
+   "top1_chapter": "五行相克章第十二"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.030536130536130537,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.03278688524590164
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  }
+ ],
+ "chapter|vector": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 0.7362412214279175,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.720812201499939,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7092128396034241,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.6787973046302795,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6337369084358215,
+   "top1_chapter": "囤货卖货章第七十三"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.620835542678833,
+   "top1_chapter": "放债索债章第七十八"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6307002902030945,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7110462188720703,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6474428176879883,
+   "top1_chapter": "夫妇章第四十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6575515270233154,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.5474914312362671,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6887294054031372,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.585491418838501,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.6780523061752319,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6955231428146362,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.6422857046127319,
+   "top1_chapter": "斗殴争竞章第九十六"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.641960084438324,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5898230671882629,
+   "top1_chapter": "功名到何品级章第六十六"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7924643754959106,
+   "top1_chapter": "用神章第八"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6865753531455994,
+   "top1_chapter": "两现章第三十二"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7088865637779236,
+   "top1_chapter": "用神元神、忌神、仇神章第九"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.700222373008728,
+   "top1_chapter": "旬空章第二十六"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5952461957931519,
+   "top1_chapter": "月破章第二十七"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.615231990814209,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6693979501724243,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6651278138160706,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6852602362632751,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7376667261123657,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6788459420204163,
+   "top1_chapter": "世应章第六"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6370387077331543,
+   "top1_chapter": "六冲章第二十"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.5312233567237854,
+   "top1_chapter": "乡试章第五十五"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.5933396220207214,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.5738875269889832,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 0.6076204776763916,
+   "top1_chapter": "岁科考章第五十"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5989925861358643,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.5441190600395203,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6061566472053528,
+   "top1_chapter": "问产妇安否章第八十八"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.5056410431861877,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5626100897789001,
+   "top1_chapter": "迁居过火章第一百九"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5881140828132629,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6014969348907471,
+   "top1_chapter": "斗殴争竞章第九十六"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.6101740598678589
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5504939556121826
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5885388255119324
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5156879425048828
+  }
+ ],
+ "chapter|bm25": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 8.947427575515002,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 10.826756488539727,
+   "top1_chapter": "放债索债章第七十八"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 14.893099277322477,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 12.57777572421536,
+   "top1_chapter": "病源章第一百零一"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.357101190031727,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 4.710916521930577,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 10.147408070912924,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 10.032793335503861,
+   "top1_chapter": "投麾效用入武从军章第六十"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 6.827394253785538,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 4.754266069696553,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 12.221832942404184,
+   "top1_chapter": "延医章第一百三"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 5.492123221127091,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 11.471369874438446,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 27.51441098916693,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 4.710864092019276,
+   "top1_chapter": "投麾效用入武从军章第六十"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 12.08215948306006,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 12.6668159343786,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 14.9278585354196,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 14.466034743563325,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 18.672771751078223,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 7.580534233001718,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 7.331093105452425,
+   "top1_chapter": "月将章第十六"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 10.463583529475207,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 19.12937316179994,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 13.011519432950593,
+   "top1_chapter": "岁科考章第五十"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 38.16637929302783,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 25.137546627046767,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 9.927511633454746,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 23.00459012255517,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 11.509964443387746,
+   "top1_chapter": "五行相克章第十二"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 16.700000441433126,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 14.043588353184628,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 12.216108917182051,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 26.823223421958033,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.357101190031727,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 7.740657052131391,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.333379530458136,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.720736454001811,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.061675659392809,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 6.101834501111375
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 9.472398354179774
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  }
+ ],
+ "chapter|hybrid": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.03177805800756621,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03131881575727918,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 7,
+   "way": "chapter",
+   "top1_score": 0.03076923076923077,
+   "top1_chapter": "占地形势章第一百二十"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.029551337359792925,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "借贷章第七十七"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.02964426877470356,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03131881575727918,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 10,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "投麾效用入武从军章第六十"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "用神章第八"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03149801587301587,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "用神元神、忌神、仇神章第九"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "旬空章第二十六"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03200204813108039,
+   "top1_chapter": "月破章第二十七"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "进神退神章第二十九"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03131881575727918,
+   "top1_chapter": "世应章第六"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "六冲章第二十"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "五行相克章第十二"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.032018442622950824,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.032018442622950824,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03131881575727918,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.03055037313432836,
+   "top1_chapter": "兄弟章第四十二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 0.030679156908665108,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.03125,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.03278688524590164
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  }
+ ],
+ "semantic|vector": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 9,
+   "way": "chapter",
+   "top1_score": 0.7354152202606201,
+   "top1_chapter": "博戏章第八十"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7467542290687561,
+   "top1_chapter": "求财章第六十八"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7010771036148071,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.637805163860321,
+   "top1_chapter": "卖货宜守宜动章第七十四"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5666329264640808,
+   "top1_chapter": "囤货卖货章第七十三"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.5751198530197144,
+   "top1_chapter": "买何货为吉章第七十六"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6018605828285217,
+   "top1_chapter": "买何货为吉章第七十六"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7112486958503723,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6313235759735107,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6715545654296875,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5337463617324829,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6788801550865173,
+   "top1_chapter": "疾病章第九十九"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5861718058586121,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6803995370864868,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7081381678581238,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6270042061805725,
+   "top1_chapter": "斗殴争竞章第九十六"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6142897009849548,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5907203555107117,
+   "top1_chapter": "僧官道纪医官(杂)职阴阳寺官章第六十五"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.7924327254295349,
+   "top1_chapter": "用神章第八"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6617088913917542,
+   "top1_chapter": "两现章第三十二"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.718948483467102,
+   "top1_chapter": "用神元神、忌神、仇神章第九"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.6162121891975403,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5949719548225403,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.5593729615211487,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.5428513288497925,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6703505516052246,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6832851767539978,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6939934492111206,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.6388239860534668,
+   "top1_chapter": "占地形势章第一百二十"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6647857427597046,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.5065407752990723,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 0.536101758480072,
+   "top1_chapter": "独发章第三十一"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.5580366253852844,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.6078400611877441,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6768471002578735,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 8,
+   "way": "chapter",
+   "top1_score": 0.5230870246887207,
+   "top1_chapter": "买何货为吉章第七十六"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6272348761558533,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.510424792766571,
+   "top1_chapter": "童试章第四十九"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.553049623966217,
+   "top1_chapter": "修方动土章第一百八"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.536901593208313,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.6162179112434387,
+   "top1_chapter": "斗殴争竞章第九十六"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.624373197555542
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5627277493476868
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.5925092697143555
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.52320396900177
+  }
+ ],
+ "semantic|bm25": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 9.92451142500604,
+   "top1_chapter": "八卦章第一"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 9.63800962211553,
+   "top1_chapter": "求财章第六十八"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 15.828349325504547,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 12.65077075777844,
+   "top1_chapter": "病源章第一百零一"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.480781095146493,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 4.545602113530162,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 9.702521507120501,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 7.917794224316942,
+   "top1_chapter": "在任吉凶章第五十七"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 6,
+   "way": "chapter",
+   "top1_score": 6.8423896952898176,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.152189222299638,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 12.357953399151342,
+   "top1_chapter": "延医章第一百三"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 5.549281210486705,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 10.915638266134678,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 28.7370290325751,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 3.7352593945561674,
+   "top1_chapter": "囤货卖货章第七十三"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 13.296927007872117,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 9.420599547084795,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 13.501509709335592,
+   "top1_chapter": "用神章第八"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 16.98673640746842,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 15.935123861217855,
+   "top1_chapter": "用神元神、忌神、仇神章第九"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 7.560484392361733,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 7.137517344954296,
+   "top1_chapter": "月将章第十六"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 10.990477600460991,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 17.128376174149942,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 12.352132131864677,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 38.41085721383145,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 25.132085046623246,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 10.015298178670651,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 22.15808208411495,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 11.537283873944727,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 17.450277209832727,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 9.012385758884255,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 13.393923963437418,
+   "top1_chapter": "治经章第四十六"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 29.024556278530877,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.480781095146493,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.265683792376322,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.424976344462244,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 6.151534095762853,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0,
+   "top1_chapter": ""
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 5.172195097779731,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 4.681394829089837
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 9.144337864214942
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.0
+  }
+ ],
+ "semantic|hybrid": [
+  {
+   "id": "A01",
+   "kind": "A",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.03200204813108039,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "A02",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "求财章第六十八"
+  },
+  {
+   "id": "A03",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "谒贵求财章第六十九"
+  },
+  {
+   "id": "A04",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.026153846153846153,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A05",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.030679156908665108,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "A06",
+   "kind": "A",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "升选候补章第又五十五"
+  },
+  {
+   "id": "A07",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "买何货为吉章第七十六"
+  },
+  {
+   "id": "A08",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03225806451612903,
+   "top1_chapter": "婚姻章第八十二"
+  },
+  {
+   "id": "A09",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.030886196246139225,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A10",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.031544957774465976,
+   "top1_chapter": "胎孕章第八十七"
+  },
+  {
+   "id": "A11",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "六神章第十八"
+  },
+  {
+   "id": "A12",
+   "kind": "A",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "延医章第一百三"
+  },
+  {
+   "id": "A13",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "痘疹章第一百"
+  },
+  {
+   "id": "A14",
+   "kind": "A",
+   "rank": 8,
+   "way": "chapter",
+   "top1_score": 0.03200204813108039,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A15",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "行人章第九十四"
+  },
+  {
+   "id": "A16",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.0293236301369863,
+   "top1_chapter": "旧宅章第一百十三"
+  },
+  {
+   "id": "A17",
+   "kind": "A",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "终身功名有无章第三十八"
+  },
+  {
+   "id": "A18",
+   "kind": "A",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "僧官道纪医官(杂)职阴阳寺官章第六十五"
+  },
+  {
+   "id": "B01",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "用神章第八"
+  },
+  {
+   "id": "B02",
+   "kind": "B",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.030776515151515152,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B03",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "用神元神、忌神、仇神章第九"
+  },
+  {
+   "id": "B04",
+   "kind": "B",
+   "rank": 5,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B05",
+   "kind": "B",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "月将章第十六"
+  },
+  {
+   "id": "B06",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "暗动章第二十二"
+  },
+  {
+   "id": "B07",
+   "kind": "B",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B08",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "反伏章第二十五"
+  },
+  {
+   "id": "B09",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "归魂游魂章第又二十六"
+  },
+  {
+   "id": "B10",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "飞伏神章第二十八"
+  },
+  {
+   "id": "B11",
+   "kind": "B",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "占地形势章第一百二十"
+  },
+  {
+   "id": "B12",
+   "kind": "B",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.032266458495966696,
+   "top1_chapter": "六合章第十九"
+  },
+  {
+   "id": "C01",
+   "kind": "C",
+   "rank": 3,
+   "way": "chapter",
+   "top1_score": 0.03125,
+   "top1_chapter": "八宫图第三"
+  },
+  {
+   "id": "C02",
+   "kind": "C",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "独发章第三十一"
+  },
+  {
+   "id": "C03",
+   "kind": "C",
+   "rank": 1,
+   "way": "keyword",
+   "top1_score": 0.03252247488101534,
+   "top1_chapter": "《星煞章》第三十三"
+  },
+  {
+   "id": "C04",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.032018442622950824,
+   "top1_chapter": "治经章第四十六"
+  },
+  {
+   "id": "C05",
+   "kind": "C",
+   "rank": 1,
+   "way": "chapter",
+   "top1_score": 0.03278688524590164,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "D01",
+   "kind": "D",
+   "rank": 10,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "往何方买卖章第七十五"
+  },
+  {
+   "id": "D02",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "面圣上书、叩阉、献策、入条陈、劾奏章第六十二"
+  },
+  {
+   "id": "D03",
+   "kind": "D",
+   "rank": 4,
+   "way": "chapter",
+   "top1_score": 0.02921395544346364,
+   "top1_chapter": "随鬼入墓章第三十"
+  },
+  {
+   "id": "D04",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.031009615384615385,
+   "top1_chapter": "家宅章第一百五"
+  },
+  {
+   "id": "D05",
+   "kind": "D",
+   "rank": 0,
+   "way": "none",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "趋避章第四十"
+  },
+  {
+   "id": "D06",
+   "kind": "D",
+   "rank": 2,
+   "way": "chapter",
+   "top1_score": 0.01639344262295082,
+   "top1_chapter": "卦象图第二"
+  },
+  {
+   "id": "E01",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E02",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  },
+  {
+   "id": "E03",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.03252247488101534
+  },
+  {
+   "id": "E04",
+   "kind": "E",
+   "negative": true,
+   "top1_score": 0.01639344262295082
+  }
+ ]
+}
